@@ -1,0 +1,11 @@
+PUB_GET exit=0
+BASELINE exit=0
+MUTANT m1_stale_search_overwrites_new_search: KILLED (old search/filter response may overwrite the newer one) exit=1
+MUTANT m2_page_dedupe_disabled: KILLED (duplicate waybills across pages are shown twice) exit=1
+MUTANT m3_intake_key_not_reused: KILLED (intake retries do not reuse the persisted key) exit=1
+MUTANT m4_pickup_retry_new_key: KILLED (429 retry uses a new idempotency key) exit=1
+MUTANT m5_412_drops_draft: KILLED (412 clears scan value and chosen slot) exit=1
+MUTANT m6_refresh_not_single_flight: KILLED (concurrent callers each trigger their own token refresh) exit=1
+MUTANT m7_returned_resurrected: KILLED (returned/transferred parcels show up in active lists) exit=1
+MUTANT m8_already_picked_shown_as_success: KILLED (409 already picked is displayed as a successful pickup) exit=1
+MUTANTS_KILLED 8/8

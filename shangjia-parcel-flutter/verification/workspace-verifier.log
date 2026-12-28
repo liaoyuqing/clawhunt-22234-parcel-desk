@@ -1,0 +1,88 @@
+WORKSPACE_PUB_GET exit=0
+WORKSPACE_VERIFIER_TEST exit=1
+  The test description was: returned parcel is never written back during intake
+  
+00:03 +0 -16: Some tests failed.
+WORKSPACE_FAILS_AS_EXPECTED
+
+--- last 80 lines of verifier output ---
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: contains '重复入库'
+  Actual: '入库成功：W-UNK-001 → A-05'
+   Which: does not contain '重复入库'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart:132:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:189:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1032:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart line 132
+The test description was:
+  dropped intake response is reconciled by query without a second create
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -14: E:/Temp/nanhe-ws-m36uczrq/verifier/test/session_cache_test.dart: detail button fetches parcel detail over HTTP
+00:03 +0 -14: E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart: dropped intake response is reconciled by query without a second create [E]
+  Test failed. See exception logs above.
+  The test description was: dropped intake response is reconciled by query without a second create
+  
+00:03 +0 -14: E:/Temp/nanhe-ws-m36uczrq/verifier/test/session_cache_test.dart: detail button fetches parcel detail over HTTP
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'detail-WD0001'>]: []" (used in a call to "tap()") could not
+find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:1892:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1792:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1040:18)
+#3      main.<anonymous closure> (file:///E:/Temp/nanhe-ws-m36uczrq/verifier/test/session_cache_test.dart:70:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:189:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1032:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  detail button fetches parcel detail over HTTP
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -15: E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart: returned parcel is never written back during intake
+00:03 +0 -15: E:/Temp/nanhe-ws-m36uczrq/verifier/test/session_cache_test.dart: detail button fetches parcel detail over HTTP [E]
+  Test failed. See exception logs above.
+  The test description was: detail button fetches parcel detail over HTTP
+  
+00:03 +0 -15: E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart: returned parcel is never written back during intake
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: contains '不可回写'
+  Actual: '入库成功：W-RET-001 → A-06'
+   Which: does not contain '不可回写'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart:161:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:189:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1032:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart line 161
+The test description was:
+  returned parcel is never written back during intake
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -16: E:/Temp/nanhe-ws-m36uczrq/verifier/test/intake_test.dart: returned parcel is never written back during intake [E]
+  Test failed. See exception logs above.
+  The test description was: returned parcel is never written back during intake
+  
+00:03 +0 -16: Some tests failed.

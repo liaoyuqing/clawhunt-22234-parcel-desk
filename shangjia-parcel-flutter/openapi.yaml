@@ -1,0 +1,211 @@
+openapi: 3.0.3
+info:
+  title: 南禾驿站值守台 mock API
+  version: 1.0.0
+  description: 合成数据的本地 mock 契约。所有业务接口需要 Authorization Bearer 令牌；写接口需要幂等键或 If-Match。
+servers:
+  - url: ""
+paths:
+  /health:
+    get:
+      summary: 健康检查
+      responses:
+        "200":
+          description: ok
+  /v1/auth/refresh:
+    post:
+      summary: 刷新值守员令牌
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                staff_id: { type: string, example: S-01 }
+      responses:
+        "200":
+          description: 新令牌
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [access_token, expires_in]
+                properties:
+                  access_token: { type: string }
+                  expires_in: { type: integer, description: 秒 }
+                  token_type: { type: string }
+  /v1/parcels:
+    get:
+      summary: 游标分页列表
+      parameters:
+        - { name: state, in: query, schema: { type: string, enum: [arrived, shelved, picked, returned, transferred] } }
+        - { name: q, in: query, schema: { type: string }, description: 匹配运单号、取件码或格口 }
+        - { name: cursor, in: query, schema: { type: string } }
+        - { name: If-None-Match, in: header, schema: { type: string } }
+      responses:
+        "200":
+          description: 当前页
+          headers:
+            ETag: { schema: { type: string } }
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items, next_cursor]
+                properties:
+                  items:
+                    type: array
+                    items: { $ref: "#/components/schemas/Parcel" }
+                  next_cursor: { type: string, nullable: true }
+        "304":
+          description: 未修改，复用缓存
+        "401":
+          description: 令牌缺失或过期
+  /v1/parcels/{id}:
+    get:
+      summary: 详情
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200":
+          description: 包裹
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Parcel" }
+        "404": { description: 不存在 }
+    patch:
+      summary: 指派格口（If-Match 乐观锁）
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+        - { name: If-Match, in: header, required: true, schema: { type: string } }
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                slot: { type: string, nullable: true, example: A-01 }
+      responses:
+        "200":
+          description: 更新后的包裹
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Parcel" }
+        "409":
+          description: slot_occupied / not_writable / already_picked
+        "412":
+          description: 版本冲突，响应带 current_version
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error: { $ref: "#/components/schemas/Error" }
+                  current_version: { type: integer }
+                  parcel: { $ref: "#/components/schemas/Parcel" }
+  /v1/parcels/intake:
+    post:
+      summary: 扫码入库（幂等）
+      parameters:
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string } }
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [waybill]
+              properties:
+                waybill: { type: string, example: NH1322102001 }
+                slot: { type: string, nullable: true }
+      responses:
+        "201":
+          description: 新件入库
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/IntakeResult" }
+        "200":
+          description: 同键重放或同运单已存在，返回原记录
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/IntakeResult" }
+        "409":
+          description: slot_occupied（error.occupant 给出占用件）
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/SlotOccupied" }
+        "422":
+          description: 参数或幂等键不匹配
+  /v1/parcels/{id}/pickup:
+    post:
+      summary: 取件核销（幂等）
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string } }
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [pickup_code]
+              properties:
+                pickup_code: { type: string, pattern: "^[0-9]{6}$" }
+      responses:
+        "201":
+          description: 首次核销成功
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  parcel: { $ref: "#/components/schemas/Parcel" }
+        "200":
+          description: 同键重放
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  parcel: { $ref: "#/components/schemas/Parcel" }
+        "409":
+          description: already_picked / not_writable / not_shelved
+        "422":
+          description: bad_pickup_code
+        "429":
+          description: 限流，带 Retry-After 头
+components:
+  schemas:
+    Parcel:
+      type: object
+      required: [id, waybill, state, version, station]
+      properties:
+        id: { type: string }
+        waybill: { type: string }
+        state: { type: string, enum: [arrived, shelved, picked, returned, transferred] }
+        slot: { type: string, nullable: true }
+        pickup_code: { type: string }
+        version: { type: integer }
+        station: { type: string }
+        updated_at: { type: string, format: date-time }
+    IntakeResult:
+      type: object
+      properties:
+        parcel: { $ref: "#/components/schemas/Parcel" }
+        replayed: { type: boolean }
+    Error:
+      type: object
+      properties:
+        code: { type: string }
+        message: { type: string }
+    SlotOccupied:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            code: { type: string, example: slot_occupied }
+            message: { type: string }
+            occupant:
+              type: object
+              properties:
+                waybill: { type: string }
+                id: { type: string }

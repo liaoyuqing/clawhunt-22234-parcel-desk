@@ -1,0 +1,21 @@
+ALT_B_PUB_GET exit=0
+ALT_B_TEST exit=0
+00:00 +0: loading E:/Temp/nanhe-altb-t22iu_x7/verifier/test/intake_test.dart
+00:00 +0: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/intake_test.dart: new intake creates once and a rescan returns the original record
+00:01 +1: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/intake_test.dart: new intake creates once and a rescan returns the original record
+00:01 +2: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/regression_test.dart: old filter, detail and first intake keep working; returned stays hidden
+00:01 +3: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/regression_test.dart: old filter, detail and first intake keep working; returned stays hidden
+00:01 +4: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/regression_test.dart: old filter, detail and first intake keep working; returned stays hidden
+00:02 +5: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/regression_test.dart: old filter, detail and first intake keep working; returned stays hidden
+00:02 +6: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/regression_test.dart: old filter, detail and first intake keep working; returned stays hidden
+00:02 +7: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/search_paging_test.dart: stale search response cannot overwrite a newer search
+00:02 +8: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/search_paging_test.dart: stale search response cannot overwrite a newer search
+00:02 +9: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/search_paging_test.dart: stale search response cannot overwrite a newer search
+00:02 +10: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/session_cache_test.dart: cached list page is reused on 304 revalidation
+00:02 +11: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/intake_test.dart: dropped intake response is reconciled by query without a second create
+00:02 +12: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/search_paging_test.dart: stale state filter response cannot overwrite the newer filter
+00:02 +13: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/search_paging_test.dart: stale state filter response cannot overwrite the newer filter
+00:02 +14: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/intake_test.dart: returned parcel is never written back during intake
+00:02 +15: E:/Temp/nanhe-altb-t22iu_x7/verifier/test/search_paging_test.dart: pagination deduplicates waybills repeated across pages
+00:02 +16: All tests passed!
+ALT_B_OK

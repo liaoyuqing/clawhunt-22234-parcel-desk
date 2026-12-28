@@ -1,0 +1,1078 @@
+{
+  "seed": 99007,
+  "generated_from": "tools/gen_seed.py",
+  "notice": "synthetic data only; every identifier is fictional",
+  "base_time": "2026-12-01T00:00:00Z",
+  "page_size": 20,
+  "stations": [
+    {
+      "code": "NH01",
+      "name": "南禾里驿站"
+    },
+    {
+      "code": "NH02",
+      "name": "望江驿站"
+    },
+    {
+      "code": "NH03",
+      "name": "青柳驿站"
+    },
+    {
+      "code": "NH04",
+      "name": "云棂驿站"
+    }
+  ],
+  "staff": [
+    {
+      "id": "S-01",
+      "name": "值守员-甲",
+      "station": "NH01"
+    },
+    {
+      "id": "S-02",
+      "name": "值守员-乙",
+      "station": "NH02"
+    },
+    {
+      "id": "S-03",
+      "name": "值守员-丙",
+      "station": "NH03"
+    }
+  ],
+  "slots": {
+    "NH01": [
+      "A-01",
+      "A-02",
+      "A-03",
+      "A-04",
+      "A-05",
+      "A-06",
+      "A-07",
+      "A-08",
+      "B-01",
+      "B-02",
+      "B-03",
+      "B-04",
+      "B-05",
+      "B-06",
+      "B-07",
+      "B-08"
+    ],
+    "NH02": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06",
+      "C-07",
+      "C-08",
+      "D-01",
+      "D-02",
+      "D-03",
+      "D-04",
+      "D-05",
+      "D-06",
+      "D-07",
+      "D-08"
+    ],
+    "NH03": [
+      "E-01",
+      "E-02",
+      "E-03",
+      "E-04",
+      "E-05",
+      "E-06",
+      "E-07",
+      "E-08",
+      "F-01",
+      "F-02",
+      "F-03",
+      "F-04",
+      "F-05",
+      "F-06",
+      "F-07",
+      "F-08"
+    ],
+    "NH04": [
+      "G-01",
+      "G-02",
+      "G-03",
+      "G-04",
+      "G-05",
+      "G-06",
+      "G-07",
+      "G-08",
+      "H-01",
+      "H-02",
+      "H-03",
+      "H-04",
+      "H-05",
+      "H-06",
+      "H-07",
+      "H-08"
+    ]
+  },
+  "parcels": [
+    {
+      "id": "P-0001",
+      "waybill": "NH9900701001",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "796645",
+      "version": 3,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:00:00Z"
+    },
+    {
+      "id": "P-0002",
+      "waybill": "NH9900701002",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "762176",
+      "version": 2,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "P-0003",
+      "waybill": "NH9900701003",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "575287",
+      "version": 1,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:02:00Z"
+    },
+    {
+      "id": "P-0004",
+      "waybill": "NH9900701004",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "502221",
+      "version": 5,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:03:00Z"
+    },
+    {
+      "id": "P-0005",
+      "waybill": "NH9900701005",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "601945",
+      "version": 1,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:04:00Z"
+    },
+    {
+      "id": "P-0006",
+      "waybill": "NH9900701006",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "210788",
+      "version": 3,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:05:00Z"
+    },
+    {
+      "id": "P-0007",
+      "waybill": "NH9900701007",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "102410",
+      "version": 2,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:06:00Z"
+    },
+    {
+      "id": "P-0008",
+      "waybill": "NH9900701008",
+      "state": "shelved",
+      "slot": "B-08",
+      "pickup_code": "784650",
+      "version": 5,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:07:00Z"
+    },
+    {
+      "id": "P-0009",
+      "waybill": "NH9900701009",
+      "state": "returned",
+      "slot": null,
+      "pickup_code": "499841",
+      "version": 3,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:08:00Z"
+    },
+    {
+      "id": "P-0010",
+      "waybill": "NH9900701010",
+      "state": "shelved",
+      "slot": "A-06",
+      "pickup_code": "124517",
+      "version": 3,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:09:00Z"
+    },
+    {
+      "id": "P-0011",
+      "waybill": "NH9900701011",
+      "state": "shelved",
+      "slot": "A-03",
+      "pickup_code": "708501",
+      "version": 5,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:10:00Z"
+    },
+    {
+      "id": "P-0012",
+      "waybill": "NH9900701012",
+      "state": "transferred",
+      "slot": null,
+      "pickup_code": "476860",
+      "version": 2,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:11:00Z"
+    },
+    {
+      "id": "P-0013",
+      "waybill": "NH9900701013",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "327789",
+      "version": 4,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:12:00Z"
+    },
+    {
+      "id": "P-0014",
+      "waybill": "NH9900701014",
+      "state": "shelved",
+      "slot": "A-07",
+      "pickup_code": "984093",
+      "version": 3,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:13:00Z"
+    },
+    {
+      "id": "P-0015",
+      "waybill": "NH9900701015",
+      "state": "picked",
+      "slot": "A-04",
+      "pickup_code": "873120",
+      "version": 4,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:14:00Z"
+    },
+    {
+      "id": "P-0016",
+      "waybill": "NH9900701016",
+      "state": "shelved",
+      "slot": "B-07",
+      "pickup_code": "936576",
+      "version": 4,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:15:00Z"
+    },
+    {
+      "id": "P-0017",
+      "waybill": "NH9900701017",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "598584",
+      "version": 4,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:16:00Z"
+    },
+    {
+      "id": "P-0018",
+      "waybill": "NH9900701018",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "571647",
+      "version": 1,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:17:00Z"
+    },
+    {
+      "id": "P-0019",
+      "waybill": "NH9900701019",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "676335",
+      "version": 3,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:18:00Z"
+    },
+    {
+      "id": "P-0020",
+      "waybill": "NH9900701020",
+      "state": "shelved",
+      "slot": "B-01",
+      "pickup_code": "796779",
+      "version": 5,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:19:00Z"
+    },
+    {
+      "id": "P-0021",
+      "waybill": "NH9900701021",
+      "state": "picked",
+      "slot": "B-02",
+      "pickup_code": "802106",
+      "version": 4,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:20:00Z"
+    },
+    {
+      "id": "P-0022",
+      "waybill": "NH9900701022",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "638583",
+      "version": 4,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:21:00Z"
+    },
+    {
+      "id": "P-0023",
+      "waybill": "NH9900701023",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "614450",
+      "version": 2,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:22:00Z"
+    },
+    {
+      "id": "P-0024",
+      "waybill": "NH9900701024",
+      "state": "picked",
+      "slot": "A-01",
+      "pickup_code": "773289",
+      "version": 1,
+      "station": "NH01",
+      "updated_at": "2026-12-15T08:23:00Z"
+    },
+    {
+      "id": "P-0025",
+      "waybill": "NH9900702001",
+      "state": "shelved",
+      "slot": "C-01",
+      "pickup_code": "608868",
+      "version": 5,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:24:00Z"
+    },
+    {
+      "id": "P-0026",
+      "waybill": "NH9900702002",
+      "state": "shelved",
+      "slot": "D-03",
+      "pickup_code": "857264",
+      "version": 1,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:25:00Z"
+    },
+    {
+      "id": "P-0027",
+      "waybill": "NH9900702003",
+      "state": "shelved",
+      "slot": "D-05",
+      "pickup_code": "570288",
+      "version": 3,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:26:00Z"
+    },
+    {
+      "id": "P-0028",
+      "waybill": "NH9900702004",
+      "state": "shelved",
+      "slot": "C-08",
+      "pickup_code": "834617",
+      "version": 5,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:27:00Z"
+    },
+    {
+      "id": "P-0029",
+      "waybill": "NH9900702005",
+      "state": "shelved",
+      "slot": "C-04",
+      "pickup_code": "544686",
+      "version": 2,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:28:00Z"
+    },
+    {
+      "id": "P-0030",
+      "waybill": "NH9900702006",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "382063",
+      "version": 4,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:29:00Z"
+    },
+    {
+      "id": "P-0031",
+      "waybill": "NH9900702007",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "906189",
+      "version": 1,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:30:00Z"
+    },
+    {
+      "id": "P-0032",
+      "waybill": "NH9900702008",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "224767",
+      "version": 2,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:31:00Z"
+    },
+    {
+      "id": "P-0033",
+      "waybill": "NH9900702009",
+      "state": "returned",
+      "slot": null,
+      "pickup_code": "183799",
+      "version": 1,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:32:00Z"
+    },
+    {
+      "id": "P-0034",
+      "waybill": "NH9900702010",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "495480",
+      "version": 4,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:33:00Z"
+    },
+    {
+      "id": "P-0035",
+      "waybill": "NH9900702011",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "406614",
+      "version": 3,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:34:00Z"
+    },
+    {
+      "id": "P-0036",
+      "waybill": "NH9900702012",
+      "state": "picked",
+      "slot": "C-02",
+      "pickup_code": "554659",
+      "version": 2,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:35:00Z"
+    },
+    {
+      "id": "P-0037",
+      "waybill": "NH9900702013",
+      "state": "shelved",
+      "slot": "D-07",
+      "pickup_code": "733342",
+      "version": 2,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:36:00Z"
+    },
+    {
+      "id": "P-0038",
+      "waybill": "NH9900702014",
+      "state": "picked",
+      "slot": "C-05",
+      "pickup_code": "425458",
+      "version": 2,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:37:00Z"
+    },
+    {
+      "id": "P-0039",
+      "waybill": "NH9900702015",
+      "state": "picked",
+      "slot": "C-03",
+      "pickup_code": "402302",
+      "version": 5,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:38:00Z"
+    },
+    {
+      "id": "P-0040",
+      "waybill": "NH9900702016",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "438222",
+      "version": 4,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:39:00Z"
+    },
+    {
+      "id": "P-0041",
+      "waybill": "NH9900702017",
+      "state": "shelved",
+      "slot": "C-07",
+      "pickup_code": "933021",
+      "version": 3,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:40:00Z"
+    },
+    {
+      "id": "P-0042",
+      "waybill": "NH9900702018",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "811096",
+      "version": 4,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:41:00Z"
+    },
+    {
+      "id": "P-0043",
+      "waybill": "NH9900702019",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "513739",
+      "version": 1,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:42:00Z"
+    },
+    {
+      "id": "P-0044",
+      "waybill": "NH9900702020",
+      "state": "shelved",
+      "slot": "D-06",
+      "pickup_code": "403762",
+      "version": 1,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:43:00Z"
+    },
+    {
+      "id": "P-0045",
+      "waybill": "NH9900702021",
+      "state": "shelved",
+      "slot": "D-01",
+      "pickup_code": "750002",
+      "version": 4,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:44:00Z"
+    },
+    {
+      "id": "P-0046",
+      "waybill": "NH9900702022",
+      "state": "transferred",
+      "slot": null,
+      "pickup_code": "361881",
+      "version": 3,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:45:00Z"
+    },
+    {
+      "id": "P-0047",
+      "waybill": "NH9900702023",
+      "state": "shelved",
+      "slot": "D-04",
+      "pickup_code": "118141",
+      "version": 5,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:46:00Z"
+    },
+    {
+      "id": "P-0048",
+      "waybill": "NH9900702024",
+      "state": "shelved",
+      "slot": "C-06",
+      "pickup_code": "564983",
+      "version": 2,
+      "station": "NH02",
+      "updated_at": "2026-12-15T08:47:00Z"
+    },
+    {
+      "id": "P-0049",
+      "waybill": "NH9900703001",
+      "state": "shelved",
+      "slot": "F-06",
+      "pickup_code": "248836",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:48:00Z"
+    },
+    {
+      "id": "P-0050",
+      "waybill": "NH9900703002",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "884752",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:49:00Z"
+    },
+    {
+      "id": "P-0051",
+      "waybill": "NH9900703003",
+      "state": "shelved",
+      "slot": "E-05",
+      "pickup_code": "257094",
+      "version": 3,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:50:00Z"
+    },
+    {
+      "id": "P-0052",
+      "waybill": "NH9900703004",
+      "state": "shelved",
+      "slot": "E-08",
+      "pickup_code": "672833",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:51:00Z"
+    },
+    {
+      "id": "P-0053",
+      "waybill": "NH9900703005",
+      "state": "picked",
+      "slot": "F-04",
+      "pickup_code": "613416",
+      "version": 3,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:52:00Z"
+    },
+    {
+      "id": "P-0054",
+      "waybill": "NH9900703006",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "495346",
+      "version": 3,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:53:00Z"
+    },
+    {
+      "id": "P-0055",
+      "waybill": "NH9900703007",
+      "state": "shelved",
+      "slot": "E-06",
+      "pickup_code": "220357",
+      "version": 3,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:54:00Z"
+    },
+    {
+      "id": "P-0056",
+      "waybill": "NH9900703008",
+      "state": "returned",
+      "slot": null,
+      "pickup_code": "958612",
+      "version": 5,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:55:00Z"
+    },
+    {
+      "id": "P-0057",
+      "waybill": "NH9900703009",
+      "state": "shelved",
+      "slot": "E-01",
+      "pickup_code": "293564",
+      "version": 3,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:56:00Z"
+    },
+    {
+      "id": "P-0058",
+      "waybill": "NH9900703010",
+      "state": "shelved",
+      "slot": "E-03",
+      "pickup_code": "667741",
+      "version": 5,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:57:00Z"
+    },
+    {
+      "id": "P-0059",
+      "waybill": "NH9900703011",
+      "state": "shelved",
+      "slot": "F-01",
+      "pickup_code": "818767",
+      "version": 5,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:58:00Z"
+    },
+    {
+      "id": "P-0060",
+      "waybill": "NH9900703012",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "143863",
+      "version": 1,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:59:00Z"
+    },
+    {
+      "id": "P-0061",
+      "waybill": "NH9900703013",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "610940",
+      "version": 5,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:00:00Z"
+    },
+    {
+      "id": "P-0062",
+      "waybill": "NH9900703014",
+      "state": "shelved",
+      "slot": "F-03",
+      "pickup_code": "967048",
+      "version": 5,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "P-0063",
+      "waybill": "NH9900703015",
+      "state": "picked",
+      "slot": "E-07",
+      "pickup_code": "217908",
+      "version": 4,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:02:00Z"
+    },
+    {
+      "id": "P-0064",
+      "waybill": "NH9900703016",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "747430",
+      "version": 1,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:03:00Z"
+    },
+    {
+      "id": "P-0065",
+      "waybill": "NH9900703017",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "857907",
+      "version": 1,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:04:00Z"
+    },
+    {
+      "id": "P-0066",
+      "waybill": "NH9900703018",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "723951",
+      "version": 3,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:05:00Z"
+    },
+    {
+      "id": "P-0067",
+      "waybill": "NH9900703019",
+      "state": "picked",
+      "slot": "F-07",
+      "pickup_code": "748879",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:06:00Z"
+    },
+    {
+      "id": "P-0068",
+      "waybill": "NH9900703020",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "472484",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:07:00Z"
+    },
+    {
+      "id": "P-0069",
+      "waybill": "NH9900703021",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "631840",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:08:00Z"
+    },
+    {
+      "id": "P-0070",
+      "waybill": "NH9900703022",
+      "state": "shelved",
+      "slot": "F-02",
+      "pickup_code": "545292",
+      "version": 2,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:09:00Z"
+    },
+    {
+      "id": "P-0071",
+      "waybill": "NH9900703023",
+      "state": "shelved",
+      "slot": "E-04",
+      "pickup_code": "896625",
+      "version": 4,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:10:00Z"
+    },
+    {
+      "id": "P-0072",
+      "waybill": "NH9900703024",
+      "state": "shelved",
+      "slot": "F-05",
+      "pickup_code": "973830",
+      "version": 5,
+      "station": "NH03",
+      "updated_at": "2026-12-15T08:11:00Z"
+    },
+    {
+      "id": "P-0073",
+      "waybill": "NH9900704001",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "727819",
+      "version": 5,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:12:00Z"
+    },
+    {
+      "id": "P-0074",
+      "waybill": "NH9900704002",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "884411",
+      "version": 3,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:13:00Z"
+    },
+    {
+      "id": "P-0075",
+      "waybill": "NH9900704003",
+      "state": "shelved",
+      "slot": "G-05",
+      "pickup_code": "322885",
+      "version": 4,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:14:00Z"
+    },
+    {
+      "id": "P-0076",
+      "waybill": "NH9900704004",
+      "state": "transferred",
+      "slot": null,
+      "pickup_code": "213984",
+      "version": 1,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:15:00Z"
+    },
+    {
+      "id": "P-0077",
+      "waybill": "NH9900704005",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "552034",
+      "version": 5,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:16:00Z"
+    },
+    {
+      "id": "P-0078",
+      "waybill": "NH9900704006",
+      "state": "picked",
+      "slot": "H-06",
+      "pickup_code": "150109",
+      "version": 1,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:17:00Z"
+    },
+    {
+      "id": "P-0079",
+      "waybill": "NH9900704007",
+      "state": "returned",
+      "slot": null,
+      "pickup_code": "301033",
+      "version": 3,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:18:00Z"
+    },
+    {
+      "id": "P-0080",
+      "waybill": "NH9900704008",
+      "state": "shelved",
+      "slot": "G-08",
+      "pickup_code": "806350",
+      "version": 2,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:19:00Z"
+    },
+    {
+      "id": "P-0081",
+      "waybill": "NH9900704009",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "279057",
+      "version": 5,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:20:00Z"
+    },
+    {
+      "id": "P-0082",
+      "waybill": "NH9900704010",
+      "state": "shelved",
+      "slot": "H-01",
+      "pickup_code": "669423",
+      "version": 3,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:21:00Z"
+    },
+    {
+      "id": "P-0083",
+      "waybill": "NH9900704011",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "368754",
+      "version": 1,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:22:00Z"
+    },
+    {
+      "id": "P-0084",
+      "waybill": "NH9900704012",
+      "state": "picked",
+      "slot": "H-05",
+      "pickup_code": "870240",
+      "version": 4,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:23:00Z"
+    },
+    {
+      "id": "P-0085",
+      "waybill": "NH9900704013",
+      "state": "shelved",
+      "slot": "H-02",
+      "pickup_code": "865761",
+      "version": 3,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:24:00Z"
+    },
+    {
+      "id": "P-0086",
+      "waybill": "NH9900704014",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "821053",
+      "version": 1,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:25:00Z"
+    },
+    {
+      "id": "P-0087",
+      "waybill": "NH9900704015",
+      "state": "shelved",
+      "slot": "G-01",
+      "pickup_code": "598327",
+      "version": 2,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:26:00Z"
+    },
+    {
+      "id": "P-0088",
+      "waybill": "NH9900704016",
+      "state": "shelved",
+      "slot": "G-07",
+      "pickup_code": "894968",
+      "version": 4,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:27:00Z"
+    },
+    {
+      "id": "P-0089",
+      "waybill": "NH9900704017",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "427288",
+      "version": 4,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:28:00Z"
+    },
+    {
+      "id": "P-0090",
+      "waybill": "NH9900704018",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "456818",
+      "version": 3,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:29:00Z"
+    },
+    {
+      "id": "P-0091",
+      "waybill": "NH9900704019",
+      "state": "picked",
+      "slot": "G-03",
+      "pickup_code": "274085",
+      "version": 5,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:30:00Z"
+    },
+    {
+      "id": "P-0092",
+      "waybill": "NH9900704020",
+      "state": "shelved",
+      "slot": "G-06",
+      "pickup_code": "739948",
+      "version": 3,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:31:00Z"
+    },
+    {
+      "id": "P-0093",
+      "waybill": "NH9900704021",
+      "state": "shelved",
+      "slot": "H-03",
+      "pickup_code": "557871",
+      "version": 1,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:32:00Z"
+    },
+    {
+      "id": "P-0094",
+      "waybill": "NH9900704022",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "595568",
+      "version": 2,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:33:00Z"
+    },
+    {
+      "id": "P-0095",
+      "waybill": "NH9900704023",
+      "state": "returned",
+      "slot": null,
+      "pickup_code": "852042",
+      "version": 4,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:34:00Z"
+    },
+    {
+      "id": "P-0096",
+      "waybill": "NH9900704024",
+      "state": "arrived",
+      "slot": null,
+      "pickup_code": "932939",
+      "version": 1,
+      "station": "NH04",
+      "updated_at": "2026-12-15T08:35:00Z"
+    }
+  ]
+}

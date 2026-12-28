@@ -1,0 +1,117 @@
+{
+  "oracle": "nanhe-parcel-oracle",
+  "version": "1.0",
+  "seed": 99007,
+  "checks_total": 21,
+  "checks_passed": 21,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "name": "cursor_pages_no_duplicates",
+      "pass": true,
+      "detail": "total=36 distinct=36"
+    },
+    {
+      "name": "cursor_union_equals_seed_shelved",
+      "pass": true,
+      "detail": "trace=36 seed=36"
+    },
+    {
+      "name": "cursor_page_sizes",
+      "pass": true,
+      "detail": "pages=[20, 16]"
+    },
+    {
+      "name": "cursor_chain_terminates",
+      "pass": true,
+      "detail": "next_cursors=[True, False]"
+    },
+    {
+      "name": "log_matches_cursor_pages",
+      "pass": true,
+      "detail": "logged=5 pages=2"
+    },
+    {
+      "name": "one_creation_per_idempotency_key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "each_new_waybill_created_once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dropped_responses_replayed_same_key",
+      "pass": true,
+      "detail": "dropped=2 "
+    },
+    {
+      "name": "rate_limited_retry_same_key",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "shelf_slots_unique_and_well_formed",
+      "pass": true,
+      "detail": "shelved=38 slots=38"
+    },
+    {
+      "name": "picked_parcels_keep_slot",
+      "pass": true,
+      "detail": "picked=15"
+    },
+    {
+      "name": "no_duplicate_waybill_or_id",
+      "pass": true,
+      "detail": "parcels=99"
+    },
+    {
+      "name": "returned_and_transferred_untouched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "parcel_count_matches_seed_plus_created",
+      "pass": true,
+      "detail": "final=99 seed=96 created=3"
+    },
+    {
+      "name": "all_business_calls_carry_auth",
+      "pass": true,
+      "detail": "v1_calls=61"
+    },
+    {
+      "name": "token_refresh_observed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "log_has_no_secret_headers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_5xx_in_final_run",
+      "pass": true,
+      "detail": "fault_503_expected_once"
+    },
+    {
+      "name": "fault_and_error_paths_covered",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "required_statuses_covered",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "perf_baseline_met",
+      "pass": true,
+      "detail": "avg_ms=7.8 bound=500"
+    }
+  ],
+  "request_log_entries": 71,
+  "replay_seed": 99007
+}

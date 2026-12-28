@@ -1,0 +1,12 @@
+# Internal handoff / review files, not part of the published task package
+session-id.txt
+REQUIREMENT.md
+REVIEW.md
+REVIEW-ROUND-*.md
+BLOCKER.md
+clean/
+
+# Scratch
+*.zip
+*.tmp
+_tmp/

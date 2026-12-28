@@ -1,0 +1,13 @@
+{
+  "name": "nanhe-parcel-mock",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency mock API for the Nanhe parcel desk Flutter task.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

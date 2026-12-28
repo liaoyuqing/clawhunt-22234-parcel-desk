@@ -1,0 +1,46 @@
+PASS exists:README.md
+PASS exists:Dockerfile
+PASS exists:PROVENANCE.md
+PASS exists:MANIFEST.md
+PASS exists:brief/task.md
+PASS exists:brief/feedback-r1.md
+PASS exists:brief/feedback-r2.md
+PASS exists:brief/feedback-r3.md
+PASS exists:openapi.yaml
+PASS exists:workspace/pubspec.yaml
+PASS exists:workspace/lib/parcel_desk.dart
+PASS exists:workspace/test/demo_smoke_test.dart
+PASS exists:solution/pubspec.yaml
+PASS exists:solution/lib/parcel_desk.dart
+PASS exists:solution/lib/data/api_client.dart
+PASS exists:solution/lib/data/parcel_controller.dart
+PASS exists:solution/lib/ui/parcel_app.dart
+PASS exists:verifier/pubspec.yaml
+PASS exists:verifier/run.py
+PASS exists:verifier/replay.py
+PASS exists:verifier/oracle.py
+PASS exists:verifier/REVIEW.md
+PASS exists:mock-express/server.mjs
+PASS exists:mock-express/data/seed.json
+PASS exists:tools/gen_seed.py
+PASS exists:tools/check_package.py
+PASS exists:tools/check_mutants.py
+PASS exists:tools/check_provenance.py
+PASS exists:scripts/verify.sh
+PASS exists:scripts/verify.py
+PASS seed:13221
+PASS seed:4_stations
+PASS seed:3_staff
+PASS seed:96_parcels
+PASS seed:state_counts {'arrived': 40, 'shelved': 36, 'picked': 12, 'transferred': 3, 'returned': 5}
+PASS seed:unique_waybills
+PASS seed:fictional_waybill_prefix
+PASS seed:held_have_slots
+PASS seed:slots_globally_unique
+PASS seed:slot_format
+PASS seed:picked_and_shelved_counts
+PASS verifier:tests_exist files=5
+PASS verifier:testwidget_count count=16
+PASS solution:has_sqlite_store
+PASS hygiene:no_platform_key_or_literal_bearer_header
+PACKAGE_OK checks=45 failed=0

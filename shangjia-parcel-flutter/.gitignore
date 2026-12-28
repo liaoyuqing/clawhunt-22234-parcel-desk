@@ -1,0 +1,16 @@
+# Flutter / Dart build caches
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+
+# Runtime logs and scratch output
+mock-express/logs/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local evidence scratch / reviewer files
+verification/mutants-work/
+verification/tmp/

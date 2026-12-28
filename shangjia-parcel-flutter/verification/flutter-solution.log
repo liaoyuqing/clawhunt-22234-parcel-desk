@@ -1,0 +1,4 @@
+00:00 +0: loading E:/AI接单/Clawhunt-2/delivery/work/22234/shangjia-parcel-flutter/solution/test/models_test.dart
+00:00 +0: PendingOp json round trip keeps idempotency data
+00:00 +1: Parcel json round trip keeps pickup code and version
+00:00 +2: All tests passed!

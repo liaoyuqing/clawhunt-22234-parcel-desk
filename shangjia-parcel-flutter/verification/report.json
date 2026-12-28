@@ -1,0 +1,143 @@
+{
+  "verifier": "nanhe-parcel-verifier",
+  "version": "1.0",
+  "ok": true,
+  "phases": [
+    {
+      "name": "gen_seed_13221",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "mock_start_13221",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "replay_13221",
+      "ok": true,
+      "exit": 0,
+      "detail": "REPLAY_OK seed=13221 steps=21 created=3"
+    },
+    {
+      "name": "oracle_13221",
+      "ok": true,
+      "exit": 0,
+      "detail": "ORACLE_OK checks=21 seed=13221"
+    },
+    {
+      "name": "gen_seed_99007",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "mock_start_99007",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "replay_99007",
+      "ok": true,
+      "exit": 0,
+      "detail": "REPLAY_OK seed=99007 steps=21 created=3"
+    },
+    {
+      "name": "oracle_99007",
+      "ok": true,
+      "exit": 0,
+      "detail": "ORACLE_OK checks=21 seed=99007"
+    },
+    {
+      "name": "flutter_version",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "pub_get_solution",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "pub_get_verifier",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "flutter_test_solution",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    },
+    {
+      "name": "flutter_test_verifier",
+      "ok": true,
+      "exit": 0,
+      "detail": ""
+    }
+  ],
+  "seed_runs": [
+    {
+      "seed": "13221",
+      "oracle_checks_total": 21,
+      "oracle_checks_passed": 21,
+      "check_names": [
+        "cursor_pages_no_duplicates",
+        "cursor_union_equals_seed_shelved",
+        "cursor_page_sizes",
+        "cursor_chain_terminates",
+        "log_matches_cursor_pages",
+        "one_creation_per_idempotency_key",
+        "each_new_waybill_created_once",
+        "dropped_responses_replayed_same_key",
+        "rate_limited_retry_same_key",
+        "shelf_slots_unique_and_well_formed",
+        "picked_parcels_keep_slot",
+        "no_duplicate_waybill_or_id",
+        "returned_and_transferred_untouched",
+        "parcel_count_matches_seed_plus_created",
+        "all_business_calls_carry_auth",
+        "token_refresh_observed",
+        "log_has_no_secret_headers",
+        "no_5xx_in_final_run",
+        "fault_and_error_paths_covered",
+        "required_statuses_covered",
+        "perf_baseline_met"
+      ]
+    },
+    {
+      "seed": "99007",
+      "oracle_checks_total": 21,
+      "oracle_checks_passed": 21,
+      "check_names": [
+        "cursor_pages_no_duplicates",
+        "cursor_union_equals_seed_shelved",
+        "cursor_page_sizes",
+        "cursor_chain_terminates",
+        "log_matches_cursor_pages",
+        "one_creation_per_idempotency_key",
+        "each_new_waybill_created_once",
+        "dropped_responses_replayed_same_key",
+        "rate_limited_retry_same_key",
+        "shelf_slots_unique_and_well_formed",
+        "picked_parcels_keep_slot",
+        "no_duplicate_waybill_or_id",
+        "returned_and_transferred_untouched",
+        "parcel_count_matches_seed_plus_created",
+        "all_business_calls_carry_auth",
+        "token_refresh_observed",
+        "log_has_no_secret_headers",
+        "no_5xx_in_final_run",
+        "fault_and_error_paths_covered",
+        "required_statuses_covered",
+        "perf_baseline_met"
+      ]
+    }
+  ]
+}

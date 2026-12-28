@@ -1,0 +1,2 @@
+SEED_OK seed=13221 parcels=96 stations=4 staff=3 counts={"arrived": 40, "picked": 12, "returned": 5, "shelved": 36, "transferred": 3} sha256=0c3645a0e25ce5f6cb3742a70c4c2b6a0cd91564e49ffc4204a8aab505ad17d2
+wrote E:\AI�ӵ�\Clawhunt-2\delivery\work\22234\shangjia-parcel-flutter\mock-express\data\seed.json
