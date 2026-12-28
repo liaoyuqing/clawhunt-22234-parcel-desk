@@ -25,6 +25,7 @@
 | verification/ | 真实运行日志、报告、oracle 结果、变异体日志 |
 | Dockerfile | 测试镜像声明（仅 Flutter 测试 + Node/Python，不含 Android SDK/模拟器；未在本机构建） |
 | PROVENANCE.md / MANIFEST.md | 逐文件作者/来源/许可/SHA-256 与清单 |
+| .gitattributes | 固定文本文件 LF（根目录与包根各一份），保证 Windows 默认 clone 哈希一致 |
 
 ## 环境
 
@@ -68,7 +69,7 @@ App 的 API_BASE 通过 --dart-define 指定（Android 模拟器访问宿主机�
 - 第二正确实现 alt_b：16/16 通过（verification/alt_b.log，ALT_B_OK）
 - 初始 workspace 反向对照：verifier 下失败（verification/workspace-verifier.log，WORKSPACE_FAILS_AS_EXPECTED）
 - 包检查：PACKAGE_OK checks=45（verification/package.log）
-- 来源检查：PROVENANCE_OK rows=79（verification/provenance.log）
+- 来源检查：PROVENANCE_OK rows=80（verification/provenance.log）；仓库根与包根 .gitattributes 固定 LF（Windows 默认 clone 哈希仍成立）
 - 静态分析：solution 与 workspace 为 0 error / 0 warning（仅 info 级风格提示），verifier No issues found（verification/analyze-*.log，均 --no-fatal-infos 退出码 0）
 - 冷启动复现：REPRODUCIBLE（verification/cold-start.log）
 

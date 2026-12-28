@@ -3,9 +3,10 @@ PASS statement:改写加工
 PASS statement:再分发
 PASS statement:seed 13221
 PASS statement:合成
+PASS hash:.gitattributes 872fd8696faa vs 872fd8696faa
 PASS hash:.gitignore 5bd68af63187 vs 5bd68af63187
 PASS hash:Dockerfile 04ee7448df50 vs 04ee7448df50
-PASS hash:README.md 7ca370ae0e64 vs 7ca370ae0e64
+PASS hash:README.md 85af003b92d0 vs 85af003b92d0
 PASS hash:brief/feedback-r1.md 5348b3213911 vs 5348b3213911
 PASS hash:brief/feedback-r2.md 8261334d9716 vs 8261334d9716
 PASS hash:brief/feedback-r3.md 394e6fb1cbbd vs 394e6fb1cbbd
@@ -53,7 +54,7 @@ PASS hash:verification/alt_b/pubspec.yaml 3bcd87cb7e3b vs 3bcd87cb7e3b
 PASS hash:verification/alt_b/test/models_test.dart dbaa2a2de646 vs dbaa2a2de646
 PASS hash:verifier/.flutter-plugins fad73a824e09 vs fad73a824e09
 PASS hash:verifier/.flutter-plugins-dependencies 30f64f2d9997 vs 30f64f2d9997
-PASS hash:verifier/REVIEW.md 2231adf7c7be vs 2231adf7c7be
+PASS hash:verifier/REVIEW.md f6d92a08771d vs f6d92a08771d
 PASS hash:verifier/oracle.py d9b4b6e44f3c vs d9b4b6e44f3c
 PASS hash:verifier/pubspec.lock 66e19b40c291 vs 66e19b40c291
 PASS hash:verifier/pubspec.yaml b17f602b794b vs b17f602b794b
@@ -82,5 +83,5 @@ PASS hash:workspace/lib/ui/parcel_app.dart 4c68b7399e1e vs 4c68b7399e1e
 PASS hash:workspace/pubspec.lock 287c2c68d65e vs 287c2c68d65e
 PASS hash:workspace/pubspec.yaml 3bcd87cb7e3b vs 3bcd87cb7e3b
 PASS hash:workspace/test/demo_smoke_test.dart fa71a9e8c4a1 vs fa71a9e8c4a1
-PASS provenance_rows rows=79
-PROVENANCE_OK rows=79 failed=0
+PASS provenance_rows rows=80
+PROVENANCE_OK rows=80 failed=0

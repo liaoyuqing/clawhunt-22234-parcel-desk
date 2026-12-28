@@ -15,9 +15,10 @@
 
 | 文件 | 作者 | 来源 | 许可 | SHA-256 | 改动/说明 |
 |---|---|---|---|---|---|
+| .gitattributes | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 872fd8696faa10e6b60ef128023d4f55082183a0ed9e7c94aee45f163dd56f97 | 新作 |
 | .gitignore | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 5bd68af63187993f79bb746e0fd348aa9f359c77b47edbe0f6a31264f2821bcb | 新作 |
 | Dockerfile | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 04ee7448df50e214a854c344682e4d8e86c7d8eb61d6ee6556a09bb2c55a3d60 | 新作 |
-| README.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 7ca370ae0e64313d02a54bc39814aba7c51ab6596e01463be037906772f0ba5a | 新作 |
+| README.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 85af003b92d0f515824af8fafdaf2c4579b5c1ab549d4c73716fb00a711b7d63 | 新作 |
 | brief/feedback-r1.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 5348b3213911a1d345a54e1aa574b77c50133c3fdc0480469f5db633ef40864c | 新作 |
 | brief/feedback-r2.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 8261334d9716e9aadc00efd86ffd0eb6833981195778e9c7e58ae1414e696aad | 新作 |
 | brief/feedback-r3.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 394e6fb1cbbd01679b63e78fedee60afa3079c645a8f8643ee3c4941655968bf | 新作 |
@@ -65,7 +66,7 @@
 | verification/alt_b/test/models_test.dart | Kestrel Works (AI-assisted) | 原创；pid 22234 第二正确实现 alt_b（ValueNotifier 快照状态 + 单文档缓存/待提交） | CC-BY-4.0 | dbaa2a2de646b09dbeebf107a629833ffaa98f8fa87da29c05b07d5e7348ec14 | 新作 |
 | verifier/.flutter-plugins | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | fad73a824e0969f3f3f6d40925cbaaaa8819edf750ef994d93a5286bed47e086 | 新作 |
 | verifier/.flutter-plugins-dependencies | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 30f64f2d999747c8666fd1140a399663e8f3e47aa546154faf8a69f80007bd5d | 新作 |
-| verifier/REVIEW.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 2231adf7c7be6adf2d569fda79e8e1faf986279105e052070cc0172152580e2f | 新作 |
+| verifier/REVIEW.md | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | f6d92a08771dc0d3640696add096c911e793688b2647f17187ade52ff732aad7 | 新作 |
 | verifier/oracle.py | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | d9b4b6e44f3c40f4fb73bb464ff371647fde834aba1e2ff19c684d16332eadd8 | 新作 |
 | verifier/pubspec.lock | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | 66e19b40c29113c6295ef6612ee1344765f1ec98f71d07a41508a7254c6bf7c7 | 新作 |
 | verifier/pubspec.yaml | Kestrel Works (AI-assisted) | 原创；pid 22234 题包 | CC-BY-4.0 | b17f602b794b5c8f07abd0537513c62f7339c2a0be6296838c96874644713aa9 | 新作 |

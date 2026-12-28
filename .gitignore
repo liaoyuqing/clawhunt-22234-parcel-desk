@@ -1,10 +1,20 @@
-# Internal handoff / review files, not part of the published task package
-session-id.txt
-REQUIREMENT.md
-REVIEW.md
-REVIEW-ROUND-*.md
-BLOCKER.md
-clean/
+# Internal handoff / review files at the repository root only.
+# Anchored patterns so shangjia-parcel-flutter/verifier/REVIEW.md is published.
+/session-id.txt
+/REQUIREMENT.md
+/REVIEW.md
+/REVIEW-ROUND-*.md
+/BLOCKER.md
+/clean/
+/lead-clean/
+/lead-clean*/
+/verify-clean*/
+
+# Internal handoff artifacts
+/assets.json
+/delivery-lint.log
+/solution-draft.json
+/solution-draft.log
 
 # Scratch
 *.zip

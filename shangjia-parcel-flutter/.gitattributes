@@ -1,0 +1,3 @@
+# Normalize all text files to LF in the repository and in working trees,
+# so Windows clones with core.autocrlf=true keep PROVENANCE SHA-256 hashes valid.
+* text=auto eol=lf
