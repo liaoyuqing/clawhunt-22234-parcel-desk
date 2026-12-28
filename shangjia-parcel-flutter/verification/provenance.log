@@ -4,9 +4,9 @@ PASS statement:再分发
 PASS statement:seed 13221
 PASS statement:合成
 PASS hash:.gitattributes 872fd8696faa vs 872fd8696faa
-PASS hash:.gitignore 5bd68af63187 vs 5bd68af63187
+PASS hash:.gitignore deae9378d174 vs deae9378d174
 PASS hash:Dockerfile 04ee7448df50 vs 04ee7448df50
-PASS hash:README.md 85af003b92d0 vs 85af003b92d0
+PASS hash:README.md 913ed3e35197 vs 913ed3e35197
 PASS hash:brief/feedback-r1.md 5348b3213911 vs 5348b3213911
 PASS hash:brief/feedback-r2.md 8261334d9716 vs 8261334d9716
 PASS hash:brief/feedback-r3.md 394e6fb1cbbd vs 394e6fb1cbbd
@@ -18,8 +18,6 @@ PASS hash:mock-express/server.mjs 6cd272e8cc62 vs 6cd272e8cc62
 PASS hash:openapi.yaml 0fb447110862 vs 0fb447110862
 PASS hash:scripts/verify.py 4ef621c0ba41 vs 4ef621c0ba41
 PASS hash:scripts/verify.sh 5abcb9321d25 vs 5abcb9321d25
-PASS hash:solution/.flutter-plugins fad73a824e09 vs fad73a824e09
-PASS hash:solution/.flutter-plugins-dependencies 7167b047141c vs 7167b047141c
 PASS hash:solution/README.md 06a9c9294684 vs 06a9c9294684
 PASS hash:solution/analysis_options.yaml b78f215e9f36 vs b78f215e9f36
 PASS hash:solution/lib/data/api_client.dart 118c7b7331e1 vs 118c7b7331e1
@@ -38,7 +36,7 @@ PASS hash:tools/check_mutants.py d56a28d4e49f vs d56a28d4e49f
 PASS hash:tools/check_package.py 98d617e0e1c0 vs 98d617e0e1c0
 PASS hash:tools/check_provenance.py cbe1bd778814 vs cbe1bd778814
 PASS hash:tools/check_workspace.py 282b28745c72 vs 282b28745c72
-PASS hash:tools/gen_docs.py 608834f6cc00 vs 608834f6cc00
+PASS hash:tools/gen_docs.py 704dc6691de0 vs 704dc6691de0
 PASS hash:tools/gen_seed.py 264ae9213156 vs 264ae9213156
 PASS hash:verification/alt_b/README.md 3b50a0d8c2c2 vs 3b50a0d8c2c2
 PASS hash:verification/alt_b/analysis_options.yaml c96856d8d1f2 vs c96856d8d1f2
@@ -52,9 +50,7 @@ PASS hash:verification/alt_b/lib/parcel_desk.dart 19ca962d1e41 vs 19ca962d1e41
 PASS hash:verification/alt_b/lib/ui/parcel_app.dart 79a9474796a0 vs 79a9474796a0
 PASS hash:verification/alt_b/pubspec.yaml 3bcd87cb7e3b vs 3bcd87cb7e3b
 PASS hash:verification/alt_b/test/models_test.dart dbaa2a2de646 vs dbaa2a2de646
-PASS hash:verifier/.flutter-plugins fad73a824e09 vs fad73a824e09
-PASS hash:verifier/.flutter-plugins-dependencies 30f64f2d9997 vs 30f64f2d9997
-PASS hash:verifier/REVIEW.md f6d92a08771d vs f6d92a08771d
+PASS hash:verifier/REVIEW.md 8369626b55c5 vs 8369626b55c5
 PASS hash:verifier/oracle.py d9b4b6e44f3c vs d9b4b6e44f3c
 PASS hash:verifier/pubspec.lock 66e19b40c291 vs 66e19b40c291
 PASS hash:verifier/pubspec.yaml b17f602b794b vs b17f602b794b
@@ -68,8 +64,6 @@ PASS hash:verifier/test/search_paging_test.dart ad3f47e677b1 vs ad3f47e677b1
 PASS hash:verifier/test/session_cache_test.dart 0d61d0cd89af vs 0d61d0cd89af
 PASS hash:verifier/test/support/fake_backend.dart baa8439eeb15 vs baa8439eeb15
 PASS hash:verifier/test/support/harness.dart acf8eba062d7 vs acf8eba062d7
-PASS hash:workspace/.flutter-plugins fad73a824e09 vs fad73a824e09
-PASS hash:workspace/.flutter-plugins-dependencies fcbebe067683 vs fcbebe067683
 PASS hash:workspace/README.md f3706c630b5f vs f3706c630b5f
 PASS hash:workspace/analysis_options.yaml c96856d8d1f2 vs c96856d8d1f2
 PASS hash:workspace/lib/data/api_client.dart 7fee92148864 vs 7fee92148864
@@ -83,5 +77,5 @@ PASS hash:workspace/lib/ui/parcel_app.dart 4c68b7399e1e vs 4c68b7399e1e
 PASS hash:workspace/pubspec.lock 287c2c68d65e vs 287c2c68d65e
 PASS hash:workspace/pubspec.yaml 3bcd87cb7e3b vs 3bcd87cb7e3b
 PASS hash:workspace/test/demo_smoke_test.dart fa71a9e8c4a1 vs fa71a9e8c4a1
-PASS provenance_rows rows=80
-PROVENANCE_OK rows=80 failed=0
+PASS provenance_rows rows=74
+PROVENANCE_OK rows=74 failed=0

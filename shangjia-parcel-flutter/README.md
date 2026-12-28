@@ -69,7 +69,7 @@ App 的 API_BASE 通过 --dart-define 指定（Android 模拟器访问宿主机�
 - 第二正确实现 alt_b：16/16 通过（verification/alt_b.log，ALT_B_OK）
 - 初始 workspace 反向对照：verifier 下失败（verification/workspace-verifier.log，WORKSPACE_FAILS_AS_EXPECTED）
 - 包检查：PACKAGE_OK checks=45（verification/package.log）
-- 来源检查：PROVENANCE_OK rows=80（verification/provenance.log）；仓库根与包根 .gitattributes 固定 LF（Windows 默认 clone 哈希仍成立）
+- 来源检查：PROVENANCE_OK rows=74（verification/provenance.log；.flutter-plugins 与 .flutter-plugins-dependencies 等 pub get 生成物不入库不入哈希表）；仓库根与包根 .gitattributes 固定 LF（Windows 默认 clone 哈希仍成立）
 - 静态分析：solution 与 workspace 为 0 error / 0 warning（仅 info 级风格提示），verifier No issues found（verification/analyze-*.log，均 --no-fatal-infos 退出码 0）
 - 冷启动复现：REPRODUCIBLE（verification/cold-start.log）
 

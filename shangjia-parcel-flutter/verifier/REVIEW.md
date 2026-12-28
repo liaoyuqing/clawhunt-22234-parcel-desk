@@ -67,6 +67,6 @@
 
 ## 七、仓库终态与行尾复现
 
-- 仓库根与包根均含 .gitattributes（* text=auto eol=lf），在 Windows 默认 core.autocrlf=true 下全新 clone 仍得到 LF 工作区，PROVENANCE.md 的文件哈希校验通过（PROVENANCE_OK rows=80）。
+- 仓库根与包根均含 .gitattributes（* text=auto eol=lf），在 Windows 默认 core.autocrlf=true 下全新 clone 仍得到 LF 工作区，PROVENANCE.md 的文件哈希校验通过（PROVENANCE_OK rows=74；.flutter-plugins 与 .flutter-plugins-dependencies 等 pub get 生成物已排除）。
 - 本文件 verifier/REVIEW.md 已纳入包内并进入 MANIFEST/PROVENANCE 哈希表；仓库根 .gitignore 的排除规则仅锚定根目录内部交接文件，不影响本文件。
-- 在全新目录 clone 后已实际复跑：python tools/check_package.py（PACKAGE_OK checks=45）、python tools/check_provenance.py（PROVENANCE_OK rows=80）、python scripts/verify.py（REPRODUCIBLE）、solution/verifier flutter test（2/2、16/16）、python tools/check_mutants.py（MUTANTS_KILLED 8/8）。具体日志见仓库 verification/ 与交接 REVIEW。
+- 在全新目录 clone 后已实际复跑：python tools/check_package.py（PACKAGE_OK checks=45）、python tools/check_provenance.py（PROVENANCE_OK rows=74）、python scripts/verify.py（REPRODUCIBLE）、solution/verifier flutter test（2/2、16/16）、python tools/check_mutants.py（MUTANTS_KILLED 8/8）。具体日志见仓库 verification/ 与交接 REVIEW。

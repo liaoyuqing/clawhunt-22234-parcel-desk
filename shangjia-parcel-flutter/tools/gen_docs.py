@@ -26,7 +26,7 @@ def main():
             dirs[:] = [d for d in dirs if d == 'alt_b']
             continue
         for n in names:
-            if n.endswith(('.pyc', '.pyo')) or n in ('MANIFEST.md', 'PROVENANCE.md'):
+            if n.endswith(('.pyc', '.pyo')) or n in ('MANIFEST.md', 'PROVENANCE.md', '.flutter-plugins', '.flutter-plugins-dependencies', '.packages'):
                 continue
             rel = os.path.relpath(os.path.join(base, n), root).replace('\\', '/')
             files.append(rel)

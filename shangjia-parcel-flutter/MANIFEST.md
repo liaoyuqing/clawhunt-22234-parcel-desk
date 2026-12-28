@@ -5,10 +5,10 @@
 | 文件 | 字节 | SHA-256 |
 |---|---:|---|
 | .gitattributes | 174 | 872fd8696faa10e6b60ef128023d4f55082183a0ed9e7c94aee45f163dd56f97 |
-| .gitignore | 251 | 5bd68af63187993f79bb746e0fd348aa9f359c77b47edbe0f6a31264f2821bcb |
+| .gitignore | 327 | deae9378d1746e54aa44d8715a18ddf77a1adad357b37241507cf2450381616d |
 | Dockerfile | 723 | 04ee7448df50e214a854c344682e4d8e86c7d8eb61d6ee6556a09bb2c55a3d60 |
-| PROVENANCE.md | 18751 | ac67101bd6947fa7f9fc6ca8f51f762c740bf458faf5dc497307842aa51e5900 |
-| README.md | 7466 | 85af003b92d0f515824af8fafdaf2c4579b5c1ab549d4c73716fb00a711b7d63 |
+| PROVENANCE.md | 17558 | adbb5d98ddcdcfb05a32b9e5207831f7aeaed788ac295dd59b73e9289b5366f0 |
+| README.md | 7565 | 913ed3e351976935a47d72504a62cd431cf138bbdbf88051116575535f199ba8 |
 | brief/feedback-r1.md | 873 | 5348b3213911a1d345a54e1aa574b77c50133c3fdc0480469f5db633ef40864c |
 | brief/feedback-r2.md | 1226 | 8261334d9716e9aadc00efd86ffd0eb6833981195778e9c7e58ae1414e696aad |
 | brief/feedback-r3.md | 963 | 394e6fb1cbbd01679b63e78fedee60afa3079c645a8f8643ee3c4941655968bf |
@@ -20,8 +20,6 @@
 | openapi.yaml | 7020 | 0fb447110862ec03e5ada265aa2f31d3081697d513366b8fa0b251c8ab6733b0 |
 | scripts/verify.py | 3725 | 4ef621c0ba41fcaccf5388b6cecb07717377bfcf9f719f302b550314a5b6befa |
 | scripts/verify.sh | 477 | 5abcb9321d25fd8eee232d7f52759c8121c6a556a4495e25c8956d749c241f2f |
-| solution/.flutter-plugins | 271 | fad73a824e0969f3f3f6d40925cbaaaa8819edf750ef994d93a5286bed47e086 |
-| solution/.flutter-plugins-dependencies | 911 | 7167b047141c3433cafed03ba2bbc4baa63fbe59748fad83a628d3678ed144d1 |
 | solution/README.md | 1095 | 06a9c9294684df95c9c33a620fd62266bb8ddc81b94b575fde58aa13da40abd6 |
 | solution/analysis_options.yaml | 85 | b78f215e9f365eb66771c8235482785b1972d8fffa62925be8e82975b6c93cbc |
 | solution/lib/data/api_client.dart | 8108 | 118c7b7331e1d2c054dfee846f7d65dadb7bd97bf60b73fd15e5b04bf9e94886 |
@@ -40,7 +38,7 @@
 | tools/check_package.py | 4763 | 98d617e0e1c0e786eca6dfb9409d79dc3c8f688b06d2c5a5408331f2f5af772d |
 | tools/check_provenance.py | 2287 | cbe1bd7788142b1d4da6ed4e001ac9f1ce311a1eea2b85d82b5c2406d329a5a1 |
 | tools/check_workspace.py | 3067 | 282b28745c7273869917faefb4f444d75a460df21dcc8ce9f589e5686a84eaeb |
-| tools/gen_docs.py | 6887 | 608834f6cc001b4c4d07d67f45c5c22b984fbf26900b614d93bc838c16b3a51e |
+| tools/gen_docs.py | 6953 | 704dc6691de071873f9dd5e2cbb91c41335b0b02b375504f329c89ccd48b445c |
 | tools/gen_seed.py | 4558 | 264ae921315604ff676492d2394ded46cdbe3bd8848e933c0acaeb284204d964 |
 | verification/alt_b/README.md | 1094 | 3b50a0d8c2c2b75f8af60370f3659d08d5df0402abfd9135e9d61ce951dde946 |
 | verification/alt_b/analysis_options.yaml | 84 | c96856d8d1f24a79ac98a3aff1a9a1d7e51d201b8130f5395e33efc6954b5626 |
@@ -54,9 +52,7 @@
 | verification/alt_b/lib/ui/parcel_app.dart | 14333 | 79a9474796a0dc88bb7a630729a9d6a0600e78bc39328a7df717e440e35e6bfe |
 | verification/alt_b/pubspec.yaml | 400 | 3bcd87cb7e3bf86c0d6daa1813d0efd064161a5bd0b2db1519193b35a219683c |
 | verification/alt_b/test/models_test.dart | 1028 | dbaa2a2de646b09dbeebf107a629833ffaa98f8fa87da29c05b07d5e7348ec14 |
-| verifier/.flutter-plugins | 271 | fad73a824e0969f3f3f6d40925cbaaaa8819edf750ef994d93a5286bed47e086 |
-| verifier/.flutter-plugins-dependencies | 911 | 30f64f2d999747c8666fd1140a399663e8f3e47aa546154faf8a69f80007bd5d |
-| verifier/REVIEW.md | 7721 | f6d92a08771dc0d3640696add096c911e793688b2647f17187ade52ff732aad7 |
+| verifier/REVIEW.md | 7804 | 8369626b55c5533a017e635387ef1074c77445a76ccdc90f574fa81e92c82fe3 |
 | verifier/oracle.py | 9965 | d9b4b6e44f3c40f4fb73bb464ff371647fde834aba1e2ff19c684d16332eadd8 |
 | verifier/pubspec.lock | 8350 | 66e19b40c29113c6295ef6612ee1344765f1ec98f71d07a41508a7254c6bf7c7 |
 | verifier/pubspec.yaml | 349 | b17f602b794b5c8f07abd0537513c62f7339c2a0be6296838c96874644713aa9 |
@@ -70,8 +66,6 @@
 | verifier/test/session_cache_test.dart | 3020 | 0d61d0cd89af50ae87f2b83f92991dca2382a7ddc4939a8576498c775653a9f0 |
 | verifier/test/support/fake_backend.dart | 14703 | baa8439eeb1526b5f4219743b5f8e99c3b7b41b710bd0d2445dff396bdd41452 |
 | verifier/test/support/harness.dart | 2435 | acf8eba062d750e83ccd42da98c297d6ca6231274d392573a45226dda65ec543 |
-| workspace/.flutter-plugins | 271 | fad73a824e0969f3f3f6d40925cbaaaa8819edf750ef994d93a5286bed47e086 |
-| workspace/.flutter-plugins-dependencies | 911 | fcbebe06768380822f96cd3efc46202e8f9a3ff1ac2186bb1906c14a5118545d |
 | workspace/README.md | 876 | f3706c630b5f0b0225cef06a40baefdf55b2f611fc2862db03790209ce3618bf |
 | workspace/analysis_options.yaml | 84 | c96856d8d1f24a79ac98a3aff1a9a1d7e51d201b8130f5395e33efc6954b5626 |
 | workspace/lib/data/api_client.dart | 8107 | 7fee9214886470230dad200c1c0ed049fa9959bbd4abcec4dd905e474c206aac |
@@ -86,4 +80,4 @@
 | workspace/pubspec.yaml | 400 | 3bcd87cb7e3bf86c0d6daa1813d0efd064161a5bd0b2db1519193b35a219683c |
 | workspace/test/demo_smoke_test.dart | 935 | fa71a9e8c4a19de55079269488cc03790e030c6e8643a80eab49ef199e5c28d0 |
 
-文件总数（含 PROVENANCE.md）：81
+文件总数（含 PROVENANCE.md）：75

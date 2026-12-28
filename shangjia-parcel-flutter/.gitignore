@@ -1,6 +1,8 @@
-# Flutter / Dart build caches
+# Flutter / Dart build caches and generated plugin metadata
 .dart_tool/
 .packages
+.flutter-plugins
+.flutter-plugins-dependencies
 build/
 *.iml
 .idea/
